@@ -168,6 +168,7 @@ A comprehensive list of the main services and databases that focus on Poland and
 - [National Debtor Registry](https://krz.ms.gov.pl/) - debtor database
 - [CEIDG - Entrepreneur Database](https://aplikacja.ceidg.gov.pl/ceidg/ceidg.public.ui/search.aspx) - sole proprietor registry
 - [Aleo - Company Database](https://aleo.com/pl/) - business directory
+- [OpenRegistry](https://openregistry.sophymarine.com) - live KRS records via MCP
 - [PKT Company Database](https://www.pkt.pl/) - business listings
 - [Biznesfinder - B2B Database](https://www.biznesfinder.pl/) - B2B directory
 - [Aleranking](https://www.aleranking.pl/) - company rankings
