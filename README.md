@@ -1,571 +1,652 @@
-# OSINT Poland - English Resources
+# OSINT Poland | December 2026 UPDATE
 
-A comprehensive list of the main services and databases that focus on Poland and Polish-speaking communities for Open Source Intelligence (OSINT) research.
+## Contents
 
-**Alternative View:** [Start.me Polish OSINT Collection](https://start.me/p/rx4q8r/polski-osint)
+| Research question | Where to start |
+| --- | --- |
+| Who runs a business and what has it filed? | [Companies](#companies) · [Business and markets](#business-and-markets) · [Public registers](#public-registers) |
+| What was advertised, built or sold? | [Real estate and construction](#real-estate-and-construction) · [Maps](#maps-and-locations) · [Regional geoportals](#regional-geoportals) · [Webcams](#public-webcams) |
+| What did a public official declare or a public body spend? | [Officials and asset declarations](#public-officials-and-asset-declarations) · [Contracts, subsidies and grants](#contracts-subsidies-and-grants) · [Law](#law) |
+| Where can I find a historical record? | [Archives](#archives) · [Books](#books) · [Names and genealogy](#names-and-genealogy) · [Religion](#religion) |
+| How can I verify an institution or a qualification? | [Education](#education) · [Healthcare](#healthcare) · [Professional registers](#professional-registers) |
+| How can I check a location or a journey? | [Transport](#transport) · [Weather](#weather) · [Historical maps](#historical-maps) |
+| Where can I check a number, domain or link? | [Phone numbers](#phone-numbers) · [Domains](#domains) · [URL shorteners](#url-shorteners) · [Radio](#radio-and-telecommunications) |
+| Where do people publish and discuss things? | [Forums](#discussion-forums) · [Media](#media-and-commentary) · [Social networks](#social-media) · [Football](#football-supporters) · [Dating](#dating-services) |
+| How do I interpret or verify a finding? | [Language and slang](#language-and-slang) · [Research resources](#research-resources) · [Test data](#test-data) · [Tor](#tor-resources) |
 
-## Table of Contents
+Use a register or an original document to verify claims from aggregators and community sites. Record the date of the document as well as the date you accessed it. Some services require an account, a subscription or a browser with JavaScript.
 
-- [Archives](#archives)
-- [Business and Market](#business-and-market)
-- [Darkweb](#darkweb)
-- [Domains](#domains)
-- [Education](#education)
-- [Companies](#companies)
-- [Discussion Forums](#discussion-forums)
-- [Other Services](#other-services)
-- [Cameras](#cameras)
-- [Phone Books and Phone Numbers](#phone-books-and-phone-numbers)
-- [Books](#books)
-- [Maps and Locations](#maps-and-locations)
-- [Medicine](#medicine)
-- [OPSEC](#opsec)
-- [People and Data](#people-and-data)
-- [Law](#law)
-- [Religion](#religion)
-- [Public Registries](#public-registries)
-- [Dating Services](#dating-services)
-- [Social Media](#social-media)
-- [URL Shorteners](#url-shorteners)
-- [SIGINT / Radio](#sigint--radio)
-- [Subcultures - Football Fans](#subcultures---football-fans)
-- [Spatial Information Systems](#spatial-information-systems)
-- [Symbols, Language and Slang](#symbols-language-and-slang)
-- [Transport](#transport)
-- [Information Sources](#information-sources)
-
-## Archives
-
-- [State Archives](https://archiwa.gov.pl/) - Polish state archives
-- [Map of State Archives](https://archiwa.gov.pl/o-nas/mapa-archiwow-panstwowych/) - archive locations
-- [Search in Archives](https://www.szukajwarchiwach.gov.pl/) - online archival collections
-- [National Digital Archive](https://www.nac.gov.pl/) - digital national archive
-- [Digital Repository of Scientific Institutes](https://rcin.org.pl/dlibra) - research publications
-- [Polona](https://polona.pl/) - four million publications
-- [IPN Archive Inventory](https://inwentarz.ipn.gov.pl/) - Institute of National Remembrance
-- [Military Historical Bureau](https://wbh.wp.mil.pl/pl/) - military history
-- [Archive of New Records](https://www.aan.gov.pl/strona-glowna) - modern Polish archives
-
-### Commercial Archives
-- [Allegro Archive](https://archiwumalle.pl/) - auction site archive
-- [TradeWatch](https://tradewatch.pl/index.jsf) - trading statistics
-- [Gratka Archive](https://gratka.pl/nieruchomosci/q/archiwum) - real estate archive
-
-### Archdiocese Archives
-- [Krakow Archdiocese Digital Archive](https://caak.upjp2.edu.pl/)
-- [Poznan Archdiocese Digital Archive](https://aap.poznan.pl/)
-- [Kielce Archdiocese Digital Archive](https://www.archiwum.diecezja.kielce.pl/)
-- [Katowice Archdiocese](https://archiwum.archidiecezjakatowicka.pl/pl/index/databases)
-- [Sandomierz Diocese](https://bdsandomierz.pl/strapi/uploads/Inwentarz_Archiwum_Diecezji_Sandomierskiej_6d91601774.pdf)
-- [Tarnow Diocese](https://archiwum.diecezjatarnow.pl/zasoby-archiwum.html)
-- [Wroclaw Archdiocese](http://www.archiwum.archidiecezja.wroc.pl/archiveresource.php)
-- [Gniezno Archdiocese](http://www.archiwum.archidiecezja.pl/pl/archiwum/dzieje-instytucji.html)
-- [Lodz Archdiocese](https://archidiecezja.lodz.pl/archiwum/?id=teksty)
-- [Bielsko-Biala Diocese](http://maluch.mikr.us:20326/cgi-bin/itbb/makwww.cgi)
-- [Parish Records](https://metryki.genbaza.pl/) - baptismal records
-
-### Digital Libraries
-- [List of Digital Libraries in Poland](https://lustrobiblioteki.pl/biblioteki-cyfrowe-polsce/)
-- [Polish Digital Library](https://pbc.uw.edu.pl/cgi/latest)
-- [Digital Interlibrary Loan](https://academica.edu.pl/)
-- [Library of Science](https://bibliotekanauki.pl/)
-- [Silesian Digital Library](https://www.sbc.org.pl/en/dlibra)
-
-## Business and Market
-
-### General Services
-- [Warsaw Stock Exchange](https://www.gpw.pl/) - main Polish stock market
-- [ETF Atlas](https://atlasetf.pl/etf-search) - ETF search
-- [Business Radar](https://www.biznesradar.pl/) - financial data
-- [StockWatch](https://www.stockwatch.pl/) - stock monitoring
-- [Stooq](https://stooq.pl/) - financial portal
-- [Investor Zone](https://strefainwestorow.pl/) - investment portal
-- [Money.pl Stock Exchange](https://www.money.pl/gielda/) - financial news
-- [Interia Stock Exchanges](https://biznes.interia.pl/gieldy/) - market data
-- [Pulse Biznesu](https://www.pb.pl/puls-inwestora/) - business news
-
-### Brokers
-[List of Securities Brokers](https://www.knf.gov.pl/podmioty/Podmioty_rynku_kapitalowego/Maklerzy_papierow_wartosciowych/lista_maklerow_papierow_wartosciowych) - official broker registry
-- [XTB](https://www.xtb.com/pl) - online broker
-- [Freedom24](https://freedom24.com/) - international broker
-- [Santander Investor](https://www.santander.pl/inwestor) - bank brokerage
-- [Pekao Brokerage](https://www.pekao.com.pl/biuro-maklerskie/klient-indywidualny.html)
-- [Noble Securities](https://noblesecurities.pl/dom-maklerski/rachunek-maklerski)
-- [Millennium Brokerage](https://www.millenniumbm.pl/)
-- [Bossa](https://bossa.pl/) - online broker
-- [Citibank Brokerage](https://www.citibank.pl/biuro-maklerskie/)
-- [PKO BP Brokerage](https://www.bm.pkobp.pl/)
-- [ING Investments](https://www.ing.pl/indywidualni/inwestycje-i-oszczednosci/konto-maklerskie)
-- [BNP Paribas Brokerage](https://www.bnpparibas.pl/biuro-maklerskie)
-- [Alior Bank Brokerage](https://www.aliorbank.pl/biuro-maklerskie.html)
-
-### Investment Blogs
-- [Marcin Iwuć](https://marciniwuc.com/) - investment blog
-- [Inwestomat](https://inwestomat.eu/) - investment education
-- [Independent Trader](https://independenttrader.pl/) - trading blog
-- [Market DNA](https://dnarynkow.pl/) - market analysis
-- [Subjectively About Finance](https://subiektywnieofinansach.pl/) - personal finance
-- [Investor Zone](https://strefainwestorow.pl/) - investment portal
-- [Qnews](https://qnews.pl/) - financial news
-
-### Gold
-- [NumiTracker](https://numitracker.com/) - coin tracking
-- [Spot Price](https://spotprice.pl/) - precious metals prices
-- [Gold Trader](https://goldtrader.pl/) - gold trading
-- [Gold Saver](https://goldsaver.pl/pl/) - gold investment
-- [Mennica Apart](https://mennica.apart.pl/) - mint products
-
-## Darkweb
-
-- [Active Tor Sites](https://itcontent.eu/aktywne-strony-tor/) - Polish darkweb guide
-- [Cebulka Forum](http://cebulka7uxchnbpvmqapg5pfos4ngaxglsktzvha7a5rigndghvadeyd.onion/index.php) - most popular Polish darkweb forum
-- [Iron Rules for Tor Users](https://payload.pl/zelazne-zasady-dla-uzytkownikow-sieci-tor/) - Tor safety guide
-
-## Domains
-
-### Domain Registry
-- [National Domain Registry](https://www.dns.pl/whois) - Polish domain registry
-- [Domain Whois](https://whois.intensys.pl/) - domain information lookup
-- [Cyberfolks Whois](https://cyberfolks.pl/domeny/whois/) - domain checker
-
-### Banned Domains
-- [Deleted Domains List](https://www.dns.pl/deleted_domains.txt) - removed domains
-- [Banned Domains Registry](https://www.rejestrdomenzakazanych.pl/) - prohibited domains
-- [Gambling Domains](https://hazard.mf.gov.pl/) - blocked gambling sites
-
-### Domain Registrars
-- [Home.pl](https://home.pl/) - Polish registrar
-- [Domenomania](https://domenomania.pl/) - domain services
-- [Netstrefa](https://www.netstrefa.pl/) - hosting and domains
-- [Cyfronet](https://www.cyfronet.pl/) - academic registrar
-
-## Education
-
-### School Lists
-- [School and Educational Institution Database](https://dane.gov.pl/pl/dataset/839) - official school registry
-- [School and Institution Registry](https://rspo.gov.pl/) - educational facility search
-- [Scientific Institution Database](https://radon.nauka.gov.pl/dane) - research institutions
-- [Scientific Institute Registry](https://bip.pan.pl/artykuly/rejestr-instytutow-naukowych-1) - institute registry
-- [Public Universities](https://www.otouczelnie.pl/szukaj/uczelnia/publiczne) - higher education
-- [Kindergarten Guide](https://poradoprzedszkola.pl/) - preschool directory
-
-### Academic Personnel
-- [PhD and Habilitation Registry](https://polon.nauka.gov.pl/opi/aa/drh/zestawienie?execution=e2s1) - doctorate holders
-- [Professor Title Registry](https://polon.nauka.gov.pl/opi/aa/prof/zestawienie?execution=e1s1) - professors
-- [Academic Personnel](https://ludzie.nauka.gov.pl/ln/) - researcher database
-- [Academic Staff Registry](https://radon.nauka.gov.pl/dane/nauczyciele-akademiccy-badacze-i-osoby-zaangazowane-w-dzialalnosc-naukowa) - academic personnel
+- [Polish OSINT collection on Start.me](https://start.me/p/rx4q8r/polski-osint) — Alternative directory in Polish.
 
 ## Companies
 
-- [GoWork - Company Reviews](https://www.gowork.pl/opinie) - employer reviews
-- [Employer Reviews](https://pracodawcy.pracuj.pl/) - job site reviews
-- [About Employers](https://www.opracodawcach.pl/) - employer database
-- [Company Panorama](https://panoramafirm.pl/) - business directory
-- [Absolvent](https://www.absolvent.pl/) - job portal
-- [Rejestr.io](https://rejestr.io/) - company analysis and data
-- [KRS Search - IMSIG](https://www.imsig.pl/szukaj) - court registry search
-- [EKRS System](https://ekrs.ms.gov.pl/web/wyszukiwarka-krs/strona-glowna/index.html) - electronic court registry
-- [National Debtor Registry](https://krz.ms.gov.pl/) - debtor database
-- [CEIDG - Entrepreneur Database](https://aplikacja.ceidg.gov.pl/ceidg/ceidg.public.ui/search.aspx) - sole proprietor registry
-- [Aleo - Company Database](https://aleo.com/pl/) - business directory
-- [PKT Company Database](https://www.pkt.pl/) - business listings
-- [Biznesfinder - B2B Database](https://www.biznesfinder.pl/) - B2B directory
-- [Aleranking](https://www.aleranking.pl/) - company rankings
+### Registration and filings
 
-### Debt Exchanges
-- [Debt Exchange - Vindicat](https://vindicat.pl/gielda-dlugow/) - debt trading
-- [Debt and Claims Exchange](https://gielda-dlugow.net/) - debt marketplace
-- [Debt Bazaar](https://www.bazar-dlugow.pl/) - debt trading platform
+Use a company’s KRS number to match its register entry to its financial statements. A sole trader will usually be listed in CEIDG. NIP is a tax identifier and REGON is a statistical identifier.
 
-## Discussion Forums
+- [National Court Register (KRS)](https://wyszukiwarka-krs.ms.gov.pl/) — Search by name, KRS, NIP or REGON and check who can represent an organisation.
+- [Financial documents (RDF)](https://rdf-przegladarka.ms.gov.pl/) — Look up annual accounts and related filings by KRS number.
+- [CEIDG](https://aplikacja.ceidg.gov.pl/ceidg/ceidg.public.ui/search.aspx) — Search the register of sole traders, including suspended and closed businesses.
+- [Statistics Poland (REGON)](https://wyszukiwarkaregon.stat.gov.pl/appBIR/index.aspx) — Cross-check a business name, address and registered activity.
+- [Central Register of Beneficial Owners (CRBR)](https://crbr.podatki.gov.pl/adcrbr/#/wyszukaj) — Check reported beneficial owners of entities covered by the register.
+- [VAT taxpayer list](https://www.gov.pl/web/kas/wykaz-podatnikow-vat) — Ministry of Finance guide to checking VAT status and registered bank accounts.
+- [National Register of Debtors (KRZ)](https://www.gov.pl/web/sprawiedliwosc/krajowy-rejestr-zadluzonych) — Ministry of Justice directory for insolvency and restructuring notices.
+- [ZUS archive of defunct employers](https://www.zus.pl/swiadczenia/emerytury/baza-zlikwidowanych-lub-przeksztalconych-zakladow-pracy) — Find out where records of dissolved or reorganised workplaces are held.
 
-- [Gazeta Forum](https://forum.gazeta.pl/forum/0,0.html#s=NavIco) - news discussion
-- [Rationalist Forum](https://www.racjonalista.pl/index.php/s,33) - rationalist community
-- [Joemonster Forum](https://joemonster.org/forum/) - entertainment forum
-- [Bytom Forum](https://forum.bytomski.pl/) - local city forum
-- [M-forum.pl](https://m-forum.pl/) - general discussion
-- [Ostrowiec Forum](http://www.ostrowiecnr1.pl/forum/) - local forum
-- [Ateista.pl](https://ateista.pl/) - atheist community
-- [Alfa Romeo Forum](https://www.forum.alfaholicy.org/) - car enthusiasts
-- [Nissan Club Poland](https://forum.nissanklub.pl/) - automotive forum
-- [Satkurier Forum](https://forum.satkurier.pl/forum/23-hyde-park/) - satellite TV
-- [DBNAO Forum](https://dbnao.net/forum/viewforum.php?f=17) - electronics
-- [Poles in Germany Forum](https://www.mypolacy.de/forum-dla-polakow-w-niemczech/) - expat community
-- [Game Hunter Forum](https://lowcygier.pl/forum/) - gaming deals
-- [Paranormal Forum](https://forum.paranormalium.pl/) - paranormal discussion
-- [Libertarian Forum](https://libertarianizm.net/) - political philosophy
-- [Elektroda Forum](https://www.elektroda.pl/rtvforum/forums.html) - electronics
-- [Polter Forum](https://forum.polter.pl/index.php) - general discussion
+### Directories and employer reviews
 
-## Other Services
+- [Rejestr.io](https://rejestr.io/) — Explore KRS entries, company filings and links between organisations.
+- [IMSiG](https://www.imsig.pl/szukaj) — Search company register entries and court announcements.
+- [ALEO](https://aleo.com/pl/) — Company profiles and business listings.
+- [Panorama Firm](https://panoramafirm.pl/) — Business directory by location and industry.
+- [pkt.pl](https://www.pkt.pl/) — Business addresses and telephone numbers.
+- [BiznesFinder](https://www.biznesfinder.pl/) — Business directory and industry articles.
+- [Aleranking](https://www.aleranking.pl/) — Company rankings and reviews.
+- [GoWork](https://www.gowork.pl/opinie) — Employee and applicant reviews.
+- [Pracuj.pl](https://pracodawcy.pracuj.pl/) — Employer profiles and recruitment information.
+- [Opracodawcach.pl](https://www.opracodawcach.pl/) — Workplace reviews.
+- [Talent Days](https://talentdays.pl/) — Jobs, internships and career events.
+- [Czy Jest Eldorado](https://czyjesteldorado.pl/) — IT job listings from job boards and company career pages.
 
-- [Sadistic](https://www.sadistic.pl/) - entertainment portal
-- [Banbye](https://banbye.com/) - social platform
-- [PCh24](https://pch24.tv/) - streaming service
-- [Jbzd](https://jbzd.com.pl/) - meme portal
-- [Wiocha.pl](https://www.wiocha.pl/) - entertainment site
-- [Glamrap](https://glamrap.pl/) - hip-hop portal
-- [Pudelek](https://www.pudelek.pl/) - celebrity gossip
-- [Nationalist](https://www.nacjonalista.pl/) - political portal
-- [Gamekeeper's Diary](https://marucha.wordpress.com/) - blog
-- [Incorrect](https://niepoprawni.pl/) - political commentary
-- [Polish Independent Media](http://zaprasza.net/) - media directory
-- [High Heels](https://www.wysokieobcasy.pl/wysokie-obcasy/0,0.html) - women's magazine
+### Debt exchanges
 
-## Cameras
+Listings describe claims offered for sale. Check their status separately before drawing conclusions.
 
-- [Airmax Streaming Cameras](https://airmax.pl/streaming-kamery) - live cameras
-- [Worldcam Poland](https://www.worldcam.pl/kamery/polska) - webcams
-- [WG Media Cameras](https://www.wgmedia.eu/kamery) - live streams
-- [Webcamera.pl](https://www.webcamera.pl/) - camera directory
-- [Stimotion](https://stimotion.pl/) - streaming platform
-- [Trax Electronik Weather Cameras](https://www.traxelektronik.pl/pogoda/kamery/) - weather cams
-- [Toya Cameras](https://go.toya.net.pl/25-kamery) - live feeds
-- [LookCam](https://lookcam.com/) - camera portal
-- [Educational Cameras](https://kamery.edu.pl/) - school cameras
-- [Live Cameras](https://kamery.live/) - streaming directory
-- [WorldCam Live](https://worldcam.live/pl/kamery) - international cameras
-- [Rzeszow Cameras](https://kamery-rzeszow.pl/) - city cameras
-- [Szczecin Live](https://lantech.com.pl/liveszczecin/) - city streaming
+- [Vindicat](https://vindicat.pl/gielda-dlugow/) — Listed claims and debt exchanges.
+- [Giełda Długów](https://gielda-dlugow.net/) — Debt listings.
+- [Bazar Długów](https://www.bazar-dlugow.pl/) — Claims offered for sale.
 
-## Phone Books and Phone Numbers
+## Real estate and construction
 
-### Registry
-- [Service Provider Database](https://bip.uke.gov.pl/numeracja/dostawca-uslug/) - telecom providers
-- [Premium Number Registry](https://bip.uke.gov.pl/wyszukiwarka-rejestr-premium) - premium numbers
+### Offers and completed sales
 
-### Number Registry
-- [Who Is It?](https://www.ktoto.info/) - unknown number lookup
-- [Unknown Number](https://www.nieznanynumer.pl/) - caller ID
-- [Unknown Number Database](https://www.nieznany-numer.pl/) - number identification
-- [Info Number](https://infonumer.pl/) - number information
+An asking price is what the seller advertised. For a completed sale, check the transaction date, floor area and market segment. Parking spaces and storage units can change what the total includes.
 
-### Phone Books
-- [Emergency Services Directory](https://ckt.uc.ost112.gov.pl/) - emergency contacts
-- [PKT Phone Book](https://www.pkt.pl/) - business directory
-- [Telecube Phone Book](https://telecube.pl/ksiazka-telefoniczna) - telecom directory
-- [Plus Phone Book](https://www.plus.pl/ksiazka-tel-abonentow) - subscriber directory
-- [Vectra Phone Book](https://www.vectra.pl/ksiazka-telefoniczna/) - cable provider
-- [Play Number Bureau](https://www.play.pl/biuronumerow) - mobile operator
-- [T-Mobile Number Bureau](https://www.t-mobile.pl/c/biuro-numerow) - mobile directory
+- [Deweloperuch](https://deweloperuch.pl/) — Track changes in developers’ asking prices and compare them with recorded transactions.
+- [Mieszkaniometr](https://mieszkaniometr.pl/) — Compare asking prices and reductions for new homes across developments.
+- [Real Estate Price Register (RCN)](https://www.geoportal.gov.pl/pl/dane/rejestr-cen-nieruchomosci-rcn/) — Official Geoportal guide to transaction records, map layers and data coverage.
+- [Gratka](https://gratka.pl/nieruchomosci) — Current property listings for comparison.
 
-## Maps and Locations
+### Land and building records
 
-### Regional Spatial Maps
-- [Open Spatial Maps](https://polska.e-mapa.net/) - national mapping portal
-- [Swietokrzyskie Maps](https://sip.e-swietokrzyskie.pl/) - regional maps
-- [Wielkopolskie Maps](https://wielkopolskie.e-mapa.net/) - voivodeship maps
-- [Lodzkie Maps](https://mapy.lodzkie.pl/) - regional portal
-- [Kujawsko-Pomorskie Portal](https://geoportal.mojregion.info/) - geographic portal
-- [Opolskie Maps](https://mapy.opolskie.pl/ergogeoportal/f?p=MAPA:113) - regional mapping
-- [Lubuskie Geoportal](https://geoportal.lubuskie.pl/lista_jednostek) - spatial data
+- [Geoportal Krajowy](https://www.geoportal.gov.pl/pl/aplikacje/geoportal-krajowy/) — Locate parcels and buildings and compare them with aerial imagery.
+- [Electronic land and mortgage registers (EKW)](https://ekw.ms.gov.pl/) — View a register when you already know its full number.
+- [Building applications and decisions (RWDZ)](https://wyszukiwarka.gunb.gov.pl/) — Search GUNB records for permit applications, decisions and construction notifications.
 
-### Historical Maps
-- [Fortification Map](http://www.fortress.hg.pl/pliki_htm/baza_mapa.htm) - military fortifications
-- [FotoPolska](https://fotopolska.eu/) - archival address photos
-- [Fortification Portal](http://www.fortifikacja.pl/?a=mapa) - 20th century fortifications
-- [WIG Map Archive](http://polski.mapywig.org/news.php) - military geographic institute
-- [Western Poland Map Archive](http://mapy.amzp.pl/) - historical maps
-- [IGREK Archive](http://igrek.amzp.pl/) - archival maps of Poland and Central Europe
+For local map layers, see [regional geoportals](#regional-geoportals).
 
-### Meteorological
-- [Aviation Weather](https://awiacja.imgw.pl/) - flight weather
-- [Precipitation Radar](https://old.radar-opadow.pl/) - weather radar
-- [METEO Portal](https://meteo.imgw.pl/dyn#group=nwp&param=t-2-agl&model=alaro4k0&loc=52,19,7) - weather data
+## Public officials and asset declarations
 
-### Other Maps
-- [Border Guard Crossings](https://strazgraniczna.pl/pl/mapa-przejsc-i-obiektow/1,dok.html) - border facilities
-- [Naval Hydrographic Office](https://bhmw.gov.pl/pl/pages/morskie-mapy-nawigacyjne-2018-09-20-v/) - maritime charts
-- [Civil Airports Registry](https://caa-pl.maps.arcgis.com/apps/Viewer/index.html?appid=8d1080b126bd43918e7dea4569d8b574) - airport locations
-- [Laser Emission Restrictions](https://caa-pl.maps.arcgis.com/apps/webappviewer/index.html?id=d1bf774f23b74986ade794cc9ad13819) - aviation safety
-- [Police Crime Threat Map](https://policja.maps.arcgis.com/apps/MapJournal/index.html?appid=338ca7cf5e5043778c76b14f696c8eab) - sexual crime threats
-- [National Security Threat Map](https://mapy.geoportal.gov.pl/iMapLite/KMZBPublic.html) - safety information
-- [Road Information Map](https://drogi.gddkia.gov.pl/mapy/mapa-informacji-drogowej) - traffic updates
-- [Targeo Maps](https://mapa.targeo.pl/) - mapping service
-- [Fuel Stations](https://autokatalog.pl/stacje-paliw) - gas station locations
-- [Electrical Grid Map](https://ebin.josm.pl/electricity/#5/51.44/20.15) - power network
-- [Polish Post Offices](https://www.poczta-polska.pl/znajdz-punkt/) - post office locations
-- [Forest Portal](https://www.bdl.lasy.gov.pl/portal/mapy) - forest information
-- [Internet Access Map](https://internet.gov.pl/) - broadband coverage
+- [Kto ma co](https://ktomaco.pl/) — Search and compare public officials’ asset declarations across years. Check the source scan for corrections, joint ownership and amounts transcribed from handwriting.
+- [Sejm deputies](https://www.sejm.gov.pl/sejm10.nsf/poslowie.xsp?type=A) — Profiles of sitting members of the 10th Sejm and their published declarations.
+- [Senate](https://www.senat.gov.pl/sklad/senatorowie/) — Senators’ profiles and parliamentary work.
+- [Polish members of the European Parliament](https://www.sejm.gov.pl/sejm10.nsf/PoslowiePE.xsp) — Asset declarations for the 2024–2029 term, published by the Sejm.
+- [MamPrawoWiedziec.pl](https://mamprawowiedziec.pl/) — Independent profiles of politicians, their statements and positions.
+- [National Electoral Commission (PKW)](https://wybory.gov.pl/index/) — Election and referendum results by year and constituency.
+- [Sejm API](https://api.sejm.gov.pl/) — Documentation for parliamentary data, including members, votes and proceedings.
+- [Public Information Bulletin (BIP)](https://www.gov.pl/web/bip) — Find an institution’s own public records, including local disclosures.
 
-## Medicine
+Compare declarations for the same reporting period. A correction can supersede an earlier filing. A missing entry in an index does not establish that a person owned nothing.
 
-- [Medical Entity Registry](https://rejestrmedyczny.pl/) - healthcare providers
-- [NFZ Clinic World](https://swiatprzychodni.pl/) - shortest queue clinics
-- [Diagnostic Laboratory Registry](https://kidl.org.pl/diagnostic/search) - lab facilities
-- [Physiotherapist Registry](https://kif.info.pl/rejestr/) - licensed physiotherapists
-- [Medical Activity Registry](https://rpwdl2.ezdrowie.gov.pl/) - healthcare entities
-- [Pharmacist Registry](https://crf.ezdrowie.gov.pl/Search) - licensed pharmacists
+## Public registers
 
-## OPSEC
+### Contracts, subsidies and grants
 
-- [Temporary Email](https://niepodam.pl/) - disposable email
-- [Data Generators](http://generatory.it/) - PESEL, NIP, REGON, ID generators
-- [Testing Tools](https://testerzy.pl/baza-wiedzy/narzedzia-online/generatory) - various generators
-- [Test Data](https://danetestowe.pl/generator) - sample data generator
-- [NIP Generator](https://generatorliczb.pl/generator-nip) - tax ID generator
-- [PESEL Generator](https://pesel.cstudios.pl/o-generatorze/generator-on-line) - personal ID generator
+- [Central Register of Contracts (CRU JSFP)](https://rejestrumow.gov.pl/) — Search contract information published by public finance sector bodies.
+- [e-Zamówienia](https://ezamowienia.gov.pl/mo-client-board/bzp/list) — Search current public procurement notices in the Biuletyn Zamówień Publicznych (BZP).
+- [Legacy BZP search](https://searchbzp.uzp.gov.pl/DaneArchiwalne) — Earlier public procurement notices.
+- [Tenders Electronic Daily (TED)](https://ted.europa.eu/pl/) — EU procurement and award notices, including contracts in Poland.
+- [SUDOP](https://sudop.uokik.gov.pl/search/aidBeneficiary) — Search for state aid reported for a beneficiary.
+- [Mapa Dotacji UE](https://mapadotacji.gov.pl/) — Explore projects supported by European funds.
+- [Public collections](https://zbiorki.gov.pl/zbiorki/index) — Check organisers, stated purposes and reports of public fundraising campaigns.
+- [Antykorupcja](https://www.antykorupcja.gov.pl/ak/analizy-i-raporty/3554,Analizy-i-raporty.html) — Published reports and analyses on corruption.
 
-## People and Data
+A tender notice describes a planned purchase. To identify the supplier and agreed amount, look for the award notice or a published contract.
 
-- [PESEL Name Registry](https://dane.gov.pl/pl/dataset/1667) - names in civil registry
-- [VAT Taxpayer Database](https://www.podatki.gov.pl/wykaz-podatnikow-vat-wyszukiwarka/) - VAT registered entities
-- [PESEL Surnames](https://dane.gov.pl/pl/dataset/568) - surnames in civil registry
-- [Surname Distribution](http://nlp.actaforte.pl:8080/Nomina/Ndistr) - geographic name distribution
-- [Search by Surname](https://nazwiska-polskie.pl/) - people finder
-- [IPN Public Information](https://katalog.bip.ipn.gov.pl/szukaj/) - historical records search
-- [Surname Statistics](https://szukaj-nazwiska.pl/) - name frequency
-- [Surname Origins](https://ornatowski.com/) - etymological research
+### Commercial tender directories
 
-### Missing and Wanted Persons
-- [Missing Persons Center](https://zaginieni.pl/home/) - missing people database
-- [Police Missing Persons](https://zaginieni.policja.gov.pl/zag/form/7,Zaginieni.html) - official missing persons
-- [Wanted Persons](https://poszukiwani.policja.gov.pl/) - police wanted list
-- [Sex Offender Registry](https://rps.ms.gov.pl/pl-PL/Public#/) - public safety database
+- [Portal ZP](https://www.portalzp.pl/przetargi) — Public tenders.
+- [Eurobudowa](https://www.eurobudowa.pl/) — Construction opportunities.
+- [Przetargi.pl](https://przetargi.pl/) — Procurement listings.
+- [Pressinfo](https://www.pressinfo.pl/) — Tender monitoring and investment notices.
 
-### Genealogy Guide
-- [Bydgoszcz Genealogy Guide](https://www.bydgoszcz.ap.gov.pl/wp-content/uploads/2024/11/Przewodnik-Genealoga-Archiwum-Panstwowe-w-Bydgoszczy.pdf) - research guide
-- [Archive Genealogy](https://archiwa.gov.pl/szukaj/genealogia/) - genealogical research
-- [Stay at Home Archives](https://www.aan.gov.pl/art,758,zostanwdomu) - online resources
-- [Polish Genealogical Society](https://genealodzy.pl/) - genealogy community
-- [Wroclaw Family Archives](https://www.wroclaw.ap.gov.pl/archiwa-rodzinne-miniserial) - family research
-- [Koszalin Genealogy Guide](https://www.koszalin.ap.gov.pl/w-poszukiwaniu-korzeni-przewodnik-genealogiczny/) - research guide
-- [Polish Roots](https://www.polishroots.com/Research/Surnames) - genealogy portal
-- [JRI-Poland](https://www.jri-poland.org/search/) - Jewish records
-- [Polish Genealogical Society of America](https://pgsa.org/) - US-based society
+### Open data and intellectual property
 
-### Cemetery Databases
-- [Grobonet](https://grobonet.com/) - grave finder
-- [Mogily.pl](http://mogily.pl/start) - cemetery database
-- [Death Records 24](https://ksiegazmarlych24.pl/) - death registry
-- [Web Cemetery](https://webcmentarz.pl/) - online cemetery
-- [Cemetery Guide](https://www.cmentarnik.net/) - burial information
-- [Find a Grave](https://www.findagrave.com/) - international graves
-- [BillionGraves](https://billiongraves.com) - cemetery records
+- [Dane.gov.pl](https://dane.gov.pl/pl) — Poland’s open data catalogue.
+- [Local Data Bank (GUS)](https://bdl.stat.gov.pl/BDL/start) — Compare indicators across municipalities, counties and regions over time.
+- [Polish Patent Office (UPRP)](https://ewyszukiwarka.pue.uprp.gov.pl/search/simple-search?lng=pl) — Search patents, trade marks and industrial designs.
+
+## Business and markets
+
+### Markets and news
+
+- [Warsaw Stock Exchange (GPW)](https://www.gpw.pl/) — Listed companies, instruments and market announcements.
+- [atlasETF](https://atlasetf.pl/etf-search) — Exchange-traded fund search.
+- [BiznesRadar](https://www.biznesradar.pl/) — Financial statements, ratios and prices.
+- [StockWatch](https://www.stockwatch.pl/) — Listed companies, analysis and prices.
+- [Stooq](https://stooq.pl/) — Market quotes and historical data.
+- [Strefa Inwestorów](https://strefainwestorow.pl/) — Companies and investment news.
+- [Money.pl](https://www.money.pl/gielda/) — Market news.
+- [Interia Biznes](https://biznes.interia.pl/gieldy) — Market quotes and commentary.
+- [Puls Biznesu](https://www.pb.pl/) — Business and investment news.
+- [Qnews](https://www.qnews.pl/) — Market analysis.
+
+### Brokers and investment firms
+
+- [KNF register of securities brokers](https://www.knf.gov.pl/podmioty/Podmioty_rynku_kapitalowego/Maklerzy_papierow_wartosciowych/lista_maklerow_papierow_wartosciowych) — Individuals listed by the Polish Financial Supervision Authority.
+- [KNF list of banks providing brokerage services](https://www.knf.gov.pl/podmioty/Podmioty_rynku_kapitalowego/Firmy_inwestycyjne_i_Agenci_firm_inwestycyjnych/Banki_prowadzace_dzialalnosc_maklerska) — Check which banks operate brokerage divisions.
+- [KNF public warnings](https://www.knf.gov.pl/dla_konsumenta/ostrzezenia_publiczne) — Published notices from the financial regulator.
+- [XTB](https://www.xtb.com/pl)
+- [Freedom24](https://freedom24.com/)
+- [Erste Biuro Maklerskie](https://www.erste.pl/inwestor)
+- [Biuro Maklerskie Pekao](https://www.pekao.com.pl/biuro-maklerskie/klient-indywidualny.html)
+- [Noble Securities](https://noblesecurities.pl/klient-indywidualny/rachunek-maklerski/)
+- [Millennium Dom Maklerski](https://www.millenniumbm.pl/)
+- [BOŚ (Bossa)](https://bossa.pl/)
+- [Biuro Maklerskie PKO BP](https://www.bm.pkobp.pl/)
+- [ING](https://www.ing.pl/indywidualni/inwestycje-i-oszczednosci/konto-maklerskie)
+- [BNP Paribas](https://www.bnpparibas.pl/biuro-maklerskie)
+- [Alior Bank](https://www.aliorbank.pl/biuro-maklerskie.html)
+
+### Independent commentary
+
+- [Marcin Iwuć](https://marciniwuc.com/) — Personal finance.
+- [Inwestomat](https://inwestomat.eu/) — Saving and investing.
+- [Independent Trader](https://independenttrader.pl/) — Market commentary.
+- [DNA Rynków](https://dnarynkow.pl/) — Market and company analysis.
+- [Subiektywnie o Finansach](https://subiektywnieofinansach.pl/) — Consumer finance.
+
+### Precious metals
+
+- [NumiTracker](https://numitracker.com/) — Compare bullion and coin prices.
+- [SpotPrice](https://spotprice.pl/) — Compare precious metal prices.
+- [GoldTrader](https://goldtrader.pl/) — Compare gold dealers’ offers.
+- [Goldsaver](https://goldsaver.pl/pl/) — Gold purchase service.
+- [Mennica Apart](https://mennica.apart.pl/) — Bullion products.
 
 ## Law
 
-- [UZP Court Search](https://orzeczenia.uzp.gov.pl/Home/Search?CountStats=True&Pg=1) - court decisions
-- [European Court of Justice](https://curia.europa.eu/juris/recherche.jsf?language=pl) - EU case law
-- [Government Legislative Process](https://legislacja.rcl.gov.pl/) - draft legislation
-- [Common Courts Decisions](https://orzeczenia.ms.gov.pl/) - judicial decisions
-- [Internet Legal Acts System](https://isap.sejm.gov.pl/isap.nsf/search.xsp) - legal database
-- [Notary Registries](https://rejestry-notarialne.pl/36) - notarial records
-- [Official Gazettes](https://dziennikiurzedowe.rcl.gov.pl/index.html) - official publications
-- [Constitutional Tribunal](https://trybunal.gov.pl/orzeczenia/) - constitutional decisions
-- [Court Decision Analysis System](https://www.saos.org.pl/search) - judicial analytics
-- [Legal Counsel Registry](https://rejestrradcow.pl/Home/Index) - legal professionals
-- [Sworn Translators](https://arch-bip.ms.gov.pl/pl/rejestry-i-ewidencje/tlumacze-przysiegli/lista-tlumaczy-przysieglych/search.html) - certified translators
-- [Court Bailiffs](https://arch-bip.ms.gov.pl/pl/rejestry-i-ewidencje/lista-komornikow-sadowych/) - enforcement officers
-- [Attorney Registry](https://rejestradwokatow.pl/adwokat/ewidencja) - bar association
-- [Legal Portal](https://www.prawo.pl/) - legal information
+### Legislation and judgments
+
+- [ELI](https://eli.gov.pl/) — Search Polish legislation and follow references between acts.
+- [Dziennik Ustaw](https://dziennikustaw.gov.pl/DU) — Official texts published in the Journal of Laws.
+- [Rządowe Centrum Legislacji](https://rcl.gov.pl/rcl/dzienniki/) — Official gazettes and publications.
+- [Rządowy Proces Legislacyjny](https://legislacja.rcl.gov.pl/) — Government bills, drafts and consultations.
+- [ISAP](https://isap.sejm.gov.pl/isap.nsf/search.xsp) — Sejm database of Polish legislation.
+- [Common courts](https://orzeczenia.ms.gov.pl/) — Published decisions of the ordinary courts.
+- [CBOSA](https://orzeczenia.nsa.gov.pl/cbo/do/query) — Decisions of the administrative courts.
+- [Constitutional Tribunal](https://ipo.trybunal.gov.pl/ipo/Szukaj) — Search rulings by case number, date or subject.
+- [Public Procurement Office (UZP)](https://orzeczenia.uzp.gov.pl/Home/Search?CountStats=True&Pg=1) — Decisions concerning procurement disputes.
+- [InfoCuria](https://infocuria.curia.europa.eu/) — Court of Justice of the European Union case law.
+- [SAOS](https://www.saos.org.pl/search) — Search and analyse court judgments.
+- [Prawo.pl](https://www.prawo.pl/) — Legal news and commentary.
+
+### Professional registers
+
+- [Rejestry Notarialne](https://rejestry-notarialne.pl/36) — Notarial register services.
+- [KIRP](https://rejestrradcow.pl/Home/Index) — Register of legal advisers (radcowie prawni).
+- [Polish Bar](https://rejestradwokatow.pl/adwokat/ewidencja) — Advocates, foreign lawyers and trainees.
+- [Ministry of Justice](https://arch-bip.ms.gov.pl/pl/rejestry-i-ewidencje/tlumacze-przysiegli/lista-tlumaczy-przysieglych/search.html) — Sworn translator directory.
+- [Ministry of Justice](https://osrodkipomocy.ms.gov.pl/pl/lista-komornikow-sadowych/) — Court enforcement officers by judicial district.
+- [Ministry of the Interior](https://www.gov.pl/web/mswia/rejestr-przedsiebiorcow-wykonujacych-dzialalnosc-regulowana-w-zakresie-uslug-detektywistycznych4) — Businesses authorised to provide detective services.
+- [Chamber of Architects](https://extranet.iarp.pl/lista/) — Active members of the Polish Chamber of Architects.
+
+## Education
+
+### Schools and institutions
+
+- [RSPO](https://rspo.gov.pl/) — Find a school or educational institution by name or location.
+- [Schools on Dane.gov.pl](https://dane.gov.pl/pl/dataset/839) — Downloadable education data.
+- [RAD-on](https://radon.nauka.gov.pl/dane) — Universities, research institutions and academic promotion proceedings. Look under *Postępowania awansowe* for doctoral, habilitation and professorial proceedings.
+- [Polish Academy of Sciences (PAN)](https://bip.pan.pl/artykuly/rejestr-instytutow-naukowych-1) — Register of scientific institutes.
+- [Otouczelnie](https://www.otouczelnie.pl/szukaj/uczelnia/publiczne) — Directory of public universities.
+- [Poradoprzedszkola.pl](https://poradoprzedszkola.pl/) — Preschool directory.
+
+### Researchers
+
+- [Ludzie Nauki](https://ludzie.nauka.gov.pl/ln/) — Researcher profiles.
+- [RAD-on academic staff](https://radon.nauka.gov.pl/dane/nauczyciele-akademiccy-badacze-i-osoby-zaangazowane-w-dzialalnosc-naukowa) — University teachers, researchers and other research personnel.
+
+## Healthcare
+
+- [RPWDL](https://rpwdl2.ezdrowie.gov.pl/) — Official register of healthcare providers.
+- [KIDL](https://kidl.org.pl/rejestry/) — Laboratory and medical laboratory professional registers.
+- [KIF](https://kif.info.pl/rejestr/) — Registered physiotherapists.
+- [Central Register of Pharmacists](https://crf.ezdrowie.gov.pl/Search) — Professional registration search.
+- [NFZ appointment finder](https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia) — Waiting times and available appointments reported to the National Health Fund.
+- [Rejestr Medyczny](https://rejestrmedyczny.pl/) — Directory based on healthcare register data.
+- [Świat Przychodni](https://swiatprzychodni.pl/) — Compare waiting times for publicly funded care.
+
+## Archives
+
+- [Archiwa Państwowe](https://archiwa.gov.pl/) — State Archives of Poland.
+- [Map of state archives](https://archiwa.gov.pl/o-nas/mapa-archiwow-panstwowych/) — Locate the archive responsible for an area.
+- [Szukaj w Archiwach](https://www.szukajwarchiwach.gov.pl/) — Search archival descriptions, collections and scans.
+- [National Digital Archives (NAC)](https://www.nac.gov.pl/) — Photographs, film and sound recordings.
+- [Institute of National Remembrance (IPN)](https://inwentarz.ipn.gov.pl/) — Archival inventory.
+- [IPN public catalogues](https://katalog.bip.ipn.gov.pl/szukaj/) — Historical records published in the Public Information Bulletin.
+- [Military Historical Bureau](https://wbh.wp.mil.pl/pl/) — Historical collections and archival information.
+- [Archiwum Akt Nowych (AAN)](https://aan.gov.pl/) — Modern Polish state and organisational records.
+- [State Archives databases](https://archiwa.gov.pl/szukaj/bazy-danych/) — Specialist catalogues and other finding aids.
+
+### Diocesan archives
+
+- [Kraków](https://caak.upjp2.edu.pl/) — Digital archive.
+- [Poznań](https://aap.poznan.pl/)
+- [Kielce](https://www.archiwum.diecezja.kielce.pl/)
+- [Katowice](https://archiwum.archidiecezjakatowicka.pl/pl/index/databases) — Databases.
+- [Sandomierz](https://bdsandomierz.pl/strapi/uploads/Inwentarz_Archiwum_Diecezji_Sandomierskiej_6d91601774.pdf) — Inventory (PDF).
+- [Tarnów](https://archiwum.diecezjatarnow.pl/zasoby-archiwum.html) — Holdings.
+- [Wrocław](https://archiwum.archidiecezja.wroc.pl/katalog) — Catalogue.
+- [Gniezno](http://www.archiwum.archidiecezja.pl/pl/archiwum/dzieje-instytucji.html) — Institutional history.
+- [Łódź](https://archidiecezja.lodz.pl/archiwum/?id=teksty)
+- [GenBaza](https://metryki.genbaza.pl/) — Scans and indexes of parish registers.
+
+### Auction archives
+
+- [Archiwum Alle](https://archiwumalle.pl/) — Independent archive of historical auction listings.
+- [TradeWatch](https://tradewatch.pl/index.jsf) — Allegro sales analytics.
+
+## Books
+
+- [Polona](https://polona.pl/) — Digitised books, periodicals, manuscripts and maps.
+- [National Library of Poland](https://katalogi.bn.org.pl/) — Search the shared library catalogue.
+- [Federacja Bibliotek Cyfrowych](https://fbc.pionier.net.pl/) — Search collections across Polish digital libraries.
+- [RCIN](https://rcin.org.pl/dlibra) — Digital Repository of Scientific Institutes.
+- [Lustro Biblioteki](https://lustrobiblioteki.pl/biblioteki-cyfrowe-polsce/) — Directory of digital libraries.
+- [Polonijna Biblioteka Cyfrowa](https://pbc.uw.edu.pl/cgi/latest) — Publications from Polish communities abroad.
+- [Academica](https://academica.edu.pl/) — Interlibrary access to books and journals.
+- [Biblioteka Nauki](https://bibliotekanauki.pl/) — Scholarly articles and books.
+- [Śląska Biblioteka Cyfrowa](https://www.sbc.org.pl/en/dlibra) — Silesian digital collections.
+
+## Names and genealogy
+
+### Name statistics
+
+- [Given names in PESEL](https://dane.gov.pl/pl/dataset/1667) — Aggregate counts from the population register.
+- [Surnames in PESEL](https://dane.gov.pl/pl/dataset/568) — Aggregate counts including deceased people.
+- [Nomina](http://nlp.actaforte.pl:8080/Nomina/Ndistr) — Geographical distribution of surnames.
+- [Nazwiska Polskie](https://nazwiska-polskie.pl/) — Surname distribution maps.
+- [Szukaj Nazwiska](https://szukaj-nazwiska.pl/) — Surname frequency.
+- [Ornatowski](https://ornatowski.com/) — Family history and name origins.
+
+### Genealogical research
+
+- [Geneteka](https://geneteka.genealodzy.pl/) — Search indexed birth, marriage and death records by parish and year. Look for the scan link to check the original entry.
+- [State Archives genealogy guide](https://archiwa.gov.pl/szukaj/genealogia/) — How to locate family records.
+- [Bydgoszcz State Archive](https://www.bydgoszcz.ap.gov.pl/wp-content/uploads/2024/11/Przewodnik-Genealoga-Archiwum-Panstwowe-w-Bydgoszczy.pdf) — Genealogy guide (PDF).
+- [Wrocław State Archive](https://www.wroclaw.ap.gov.pl/archiwa-rodzinne-miniserial) — Short series on family archives.
+- [Koszalin State Archive](https://www.koszalin.ap.gov.pl/w-poszukiwaniu-korzeni-przewodnik-genealogiczny/) — Guide to researching family roots.
+- [Polish Genealogical Society](https://genealodzy.pl/) — Databases and community resources.
+- [PolishRoots](https://www.polishroots.com/Research/Surnames) — Surname research.
+- [JRI-Poland](https://jri-poland.org/search/) — Jewish records from historical Polish territories.
+- [Polish Genealogical Society of America](https://pgsa.org/)
+
+### Cemetery databases
+
+- [Grobonet](https://grobonet.com/)
+- [Mogiły.pl](https://mogily.pl/start)
+- [Księga Zmarłych 24](https://ksiegazmarlych24.pl/)
+- [WebCmentarz](https://webcmentarz.pl/)
+- [Cmentarnik](https://www.cmentarnik.net/)
+- [Find a Grave](https://www.findagrave.com/)
+- [BillionGraves](https://billiongraves.com)
+
+### Official notices and missing persons
+
+- [ITAKA](https://zaginieni.pl/home/) — Missing persons and support services.
+- [Polish Police](https://zaginieni.policja.gov.pl/zag/form/7,Zaginieni.html) — Current missing person notices.
+- [Polish Police](https://poszukiwani.policja.gov.pl/) — Wanted person notices.
+- [Ministry of Justice](https://rps.ms.gov.pl/pl-PL/Public#/) — Public section of the sex offender register.
 
 ## Religion
 
-- [Religious Organizations Registry](https://www.gov.pl/web/mswia/rejestr-kosciolow-i-innych-zwiazkow-wyznaniowych) - official religious registry
-- [General Clergy Directory](https://www.rodzinakulik.eu/ogolny_wykaz_ksiezy/ogolny_wykaz_ksiezy_1_cz_1_a_j.pdf) - priest registry
-- [Imam Directory](https://mzr.pl/imamowie/) - Muslim clergy
-- [Orthodox Pastoral Care](https://www.orthodox.pl/administracja/duszpasterstwo/) - Orthodox Church ministry
+- [Ministry of the Interior](https://www.gov.pl/web/mswia/rejestr-kosciolow-i-innych-zwiazkow-wyznaniowych) — Register of churches and religious associations.
+- [Historical clergy directory](https://www.rodzinakulik.eu/ogolny_wykaz_ksiezy/ogolny_wykaz_ksiezy_1_cz_1_a_j.pdf) — Scanned volume, A–J (PDF).
+- [Muslim Religious Union in Poland](https://mzr.pl/imamowie/) — Imams.
+- [Polish Orthodox Church](https://www.orthodox.pl/administracja/duszpasterstwo/) — Pastoral services.
 
-## Public Registries
+## Maps and locations
 
-- [Open Data](https://dane.gov.pl/pl) - government open data
-- [Data Bank](https://bankdanych.io/) - statistical indicators
-- [Patent Registry](https://ewyszukiwarka.pue.uprp.gov.pl/search/simple-search?lng=pl) - patent database
-- [RWDZ Public Search](https://wyszukiwarka.gunb.gov.pl/) - public registry search
-- [Public Collections Registry](https://zbiorki.gov.pl/zbiorki/index) - fundraising registry
-- [Public Procurement Portal](https://www.portalzp.pl/przetargi) - tender registry
-- [Construction Tenders](https://www.eurobudowa.pl/) - building contracts
-- [Current Public Tenders](https://przetargi.pl/) - procurement opportunities
-- [Tender Monitoring](https://www.pressinfo.pl/) - procurement tracking
-- [Public Procurement Search](https://searchbzp.uzp.gov.pl/) - tender search
-- [EU Grants Map](https://mapadotacji.gov.pl/) - European Union funding
-- [Liquidated Workplaces Database](https://www.zus.pl/swiadczenia/emerytury/baza-zlikwidowanych-lub-przeksztalconych-zakladow-pracy) - closed businesses
-- [Anti-corruption Reports](https://www.antykorupcja.gov.pl/ak/analizy-i-raporty/3554,Analizy-i-raporty.html) - corruption analysis
-- [IT Jobs Database](https://czyjesteldorado.pl/) - tech job offers
-- [Developer Prices](https://pokazcene.com/) - real estate prices
-- [Detective Registry](https://www.gov.pl/web/mswia/rejestr-przedsiebiorcow-wykonujacych-dzialalnosc-regulowana-w-zakresie-uslug-detektywistycznych4) - private investigators
-- [Architects Registry](https://extranet.iarp.pl/lista/) - certified architects
-- [Parliament Deputies](https://www.sejm.gov.pl/sejm9.nsf/poslowie.xsp?type=A) - members of parliament
-- [Senate Members](https://www.senat.gov.pl/sklad/senatorowie/) - senators list
+### General maps
 
-## Dating Services
+- [Polska e-mapa](https://polska.e-mapa.net/) — Maps and parcel search.
+- [Targeo](https://mapa.targeo.pl/) — Streets, addresses and routes.
+- [Zabytek.pl](https://zabytek.pl/pl) — Heritage sites, descriptions and photographs.
+- [Bank Danych o Lasach](https://www.bdl.lasy.gov.pl/portal/mapy) — Forest maps and environmental layers.
+- [European electricity map](https://ebin.josm.pl/electricity/#5/51.44/20.15) — Electricity networks mapped in OpenStreetMap.
+- [Internet.gov.pl](https://internet.gov.pl/) — Reported broadband coverage.
+- [Poczta Polska](https://www.poczta-polska.pl/znajdz-punkt/) — Post offices and collection points.
+- [Krajowa Mapa Zagrożeń Bezpieczeństwa](https://kmzb.geoportal.gov.pl/) — Reported local public safety concerns.
 
-- [Ipon - For Disabled Persons](https://www.ipon.pl/randki/) - accessible dating
-- [Zapisanisobie - For Religious People](https://zapisanisobie.pl/) - faith-based dating
-- [Przeznaczeni - For People with Values](https://www.przeznaczeni.pl/) - value-based matching
-- [Sympatia Dating](https://sympatia.onet.pl/) - mainstream dating
-- [eDarling.pl](https://www.edarling.pl/) - compatibility matching
-- [Mydwoje.pl - Matrimonial Bureau](https://www.mydwoje.pl/) - marriage-focused
-- [Buziak.pl](https://buziak.pl/) - Polish dating site
+### Regional geoportals
 
-### Adult Dating
+Polish province names are paired with their English equivalents. Some regions offer more than one map viewer.
 
-- [Escort Club](https://pl.escort.club/) - escort services
-- [Kramik Classifieds](https://kramik.pl/oferty/towarzyskie) - adult classifieds
-- [LM Adult Ads](https://www.lm.pl/ogloszenia/lista/ero) - erotic classifieds
-- [Zbiornik](https://zbiornik.com/) - webcam platform
-- [Cichodaje](https://cichodaje.pl/) - adult services
-- [Erodate](https://www.erodate.pl/) - adult dating
-- [Datezone](https://www.datezone.com/) - adult platform
+- [Dolnośląskie](https://geoportal.dolnyslask.pl/start/) — Lower Silesia.
+- [Kujawsko-pomorskie](https://geoportal.mojregion.info/) — Kuyavia–Pomerania.
+- [Lubelskie](https://lubelskie.e-mapa.net/) — Lublin.
+- [Lubuskie](https://lubuskie.pl/cms/145/geoportale_lokalne_) — Lubusz, directory of local geoportals.
+- [Łódzkie](https://rsip.lodzkie.pl/) — Łódź regional GIS.
+- [Łódzkie map portal](https://mapy.lodzkie.pl/) — Łódź map viewer.
+- [Małopolskie](https://mapymalopolski.pl/) — Lesser Poland.
+- [Mazowieckie](https://msip.wrotamazowsza.pl/msip/Full.aspx) — Masovia.
+- [Opolskie](https://mapy.opolskie.pl/ergogeoportal/f?p=MAPA:113) — Opole.
+- [Podkarpackie](https://podkarpackie.e-mapa.net/) — Subcarpathia.
+- [Podlaskie](https://podlaskie.e-mapa.net/) — Podlasie.
+- [Pomorskie](https://pomorskie.e-mapa.net/) — Pomerania.
+- [Śląskie](https://geoportal.orsip.pl/) — Silesia.
+- [Świętokrzyskie](https://sip.e-swietokrzyskie.pl/sipws) — Holy Cross Province.
+- [Warmińsko-mazurskie](https://warminskomazurskie.e-mapa.net/) — Warmia–Masuria.
+- [Wielkopolskie](https://wielkopolskie.e-mapa.net/) — Greater Poland.
+- [Zachodniopomorskie](https://sip.wzp.pl/) — West Pomerania.
 
-## Social Media
+### Historical maps
 
-- [Albicla](https://albicla.com/witamy) - Polish social network
-- [Cebulka (TOR)](http://cebulka7uxchnbpvmqapg5pfos4ngaxglsktzvha7a5rigndghvadeyd.onion/) - darkweb forum
-- [Fotka](https://fotka.com/) - photo sharing
-- [GG](https://www.gg.pl/gg/pl/search) - instant messaging
-- [Hejto](https://www.hejto.pl/) - discussion platform
-- [Lurker](https://lurker.land/) - anonymous platform
-- [Mastodon](https://mastodon.online/search) - decentralized social media
-- [Moblo](http://moblo.pl/) - mobile social platform
-- [Osobie](http://osobie.pl/) - personal profiles
-- [Szmer](https://szmer.info/) - federated platform
-- [Queery](https://queer.pl/users) - LGBTQ+ community
-- [Wykop](https://wykop.pl/) - news aggregator
+- [Fotopolska](https://fotopolska.eu/) — Historical photographs of streets, buildings and towns.
+- [Mapster](https://igrek.amzp.pl/index.php) — Scanned maps of Poland and Central Europe, including historical WIG sheets.
 
-## URL Shorteners
+### Weather
 
-- [Cutt.ly](https://cutt.ly/pl) - URL shortening service
-- [Short-link.me](https://short-link.me/pl/) - link shortener
-- [Skroc.pl](https://skroc.pl/) - Polish URL shortener
-- [Tiny.pl](https://tiny.pl/) - link compression
-- [Utn.pl](https://utn.pl/) - URL shortening
+- [IMGW aviation weather](https://awiacja.imgw.pl/) — Forecasts and observations for aviation.
+- [Radar Opadów](https://old.radar-opadow.pl/) — Precipitation radar.
+- [IMGW weather maps](https://meteo.imgw.pl/dyn#group=nwp&param=t-2-agl&model=alaro4k0&loc=52,19,7) — Forecast layers and weather observations.
 
-## SIGINT / Radio
+## Public webcams
 
-- [Radio License Registry](https://bip.uke.gov.pl/pozwolenia-radiowe/wykaz-pozwolen-radiowych/) - radio permits
-- [FM Network Map](https://fm-poland.pl/mapa/) - FM node locations
-- [Radiosondes Database](https://radiosondy.info/) - weather balloon tracking
-- [Repeater Map](https://przemienniki.net/mapa) - radio repeaters
-- [Radio Frequencies](https://czestotliwosci.pl.tl/) - frequency database
-- [Mobile Network Search](https://beta.btsearch.pl/) - cell tower locations
-- [BTS Database](https://bts.socware.pl/) - base station information
+### National and regional directories
 
-## Subcultures - Football Fans
+- [WorldCam](https://www.worldcam.pl/kamery/polska) — Public views in Poland.
+- [WebCamera.pl](https://www.webcamera.pl/)
+- [AirMAX](https://airmax.pl/streaming-kamery)
+- [WGmedia](https://www.wgmedia.eu/kamery)
+- [Stimotion](https://stimotion.pl/)
+- [TOYA GO](https://go.toya.net.pl/25-kamery)
+- [Kamery.edu.pl](https://kamery.edu.pl/)
+- [Kamery.live](https://kamery.live/)
+- [WorldCam.live](https://worldcam.live/pl/kamery)
 
-- [Kibice.net](https://www.kibice.net/forum/) - football fan forum
-- [Style Kibica](https://www.stylkibica.net/grill/) - ultras community
-- [Off-pitch Meetings](https://stadionowioprawcy.net/kategoria/pozaboiskowe-spotkania/) - stadium supporters
-- [Teams, Agreements, Alliances](https://stadionowioprawcy.net/wybierz-ekipe/) - fan group relations
-- [Forum Gieksy](https://forumgieksy.pl/) - fan community
-- [Forum Niebiescy](https://forumniebiescy.pl/) - team supporters
-- [Legia Warsaw Fans](https://forum.legionisci.com/) - club forum
-- [Cracovia Discussion](https://cracovia.krakow.pl/?sort=latest) - team forum
-- [Slask Wroclaw Fans](http://forumwks.pl/index.php) - supporter forum
-- [Jagiellonia Forum](https://www.forum-jagiellonii.pl/) - fan community
-- [Gornik Zabrze Forum](https://forum.sociosgornik.org/) - supporter forum
-- [Lechia Forum](http://lechia.gda.pl/forum/) - team discussion
-- [Arka Gdynia Fans](https://forum.arkowcy.pl/) - supporter community
-- [Wisloka Fans](https://www.wislokadebica.pl/forum/) - local team forum
-- [Unia Tarnow Forum](https://forum.uniatarnow.net/) - club supporters
-- [Polonia Bytom Forum](http://forum.polonia.bytom.pl/) - team forum
-- [Goral Zywiec](http://www.goralzywiec.webd.pl/forum/index.php) - local team
-- [Hutnik Krakow Forum](https://forum.hutnik.krakow.pl/) - club discussion
-- [Zaglebie Sosnowiec](https://zaglebie.sosnowiec.pl/forum/) - team forum
-- [Zyleta.info](http://zyleta.info/) - ultras information
-- [Sandecja Fans](http://www.sandecja.org/forum/viewforum.php?f=17) - supporter forum
-- [Odra Opole Fans](https://forum.resovia.rzeszow.pl/) - team community
-- [Elana Torun Fanatics](http://www.elanowcy.pl/) - supporter site
-- [Jagiellonia Forum](https://www.forum-jagiellonii.pl/) - fan discussion
+### Cities and roads
 
-## Spatial Information Systems
-
-- [Lower Silesia](https://geoportal.dolnyslask.pl/start/) - regional GIS
-- [Kuyavian-Pomeranian](https://mapy.mojregion.info/geoportal/f?p=MAPA:113) - spatial portal
-- [Lublin](http://gis.lubelskie.pl/geoportal/) - regional mapping
-- [Lubusz](http://www.rsipwl.lubuskie.pl/) - spatial information
-- [Lodz](https://rsip.lodzkie.pl/) - regional GIS
-- [Lesser Poland](https://miip.geomalopolska.pl/) - spatial portal
-- [Masovia](https://msip.wrotamazowsza.pl/msip/Full.aspx) - regional mapping
-- [Opole](https://mapy.opolskie.pl/ergogeoportal/f?p=MAPA:113) - spatial system
-- [Subcarpathian](https://podkarpackie.e-mapa.net/) - regional portal
-- [Podlaskie](https://geoportal.wrotapodlasia.pl/) - spatial information
-- [Pomeranian](https://pomorskie.e-mapa.net/) - regional GIS
-- [Silesia](https://geoportal.orsip.pl/) - spatial portal
-- [Swietokrzyskie](https://sip.e-swietokrzyskie.pl/) - regional mapping
-- [Warmian-Masurian](https://warminskomazurskie.e-mapa.net/) - spatial system
-- [Greater Poland](https://wielkopolskie.e-mapa.net/) - regional portal
-- [West Pomeranian](https://sip-mapa.wzp.pl/egis/TermsOfUse.aspx?ReturnUrl=/egis/Full.aspx) - spatial information
-
-## Symbols, Language and Slang
-
-### Symbols
-- [All Symbols](https://wszystkiesymbole.pl/) - symbol database
-
-### Languages
-- [Polish Language Dictionary](https://sjp.pwn.pl/) - official dictionary
-- [17th Century Polish Dictionary](https://sxvii.pl/#) - historical language
-- [Internet Dictionary](https://ling.pl/) - online language resource
-- [Cyrillic for Slavic Languages](https://grazdanka.tomaszdunia.pl/) - script guide
-- [Polish Dialects and Regional Languages](http://www.dialektologia.uw.edu.pl/) - linguistic research
-- [Kashubian Language](https://kaszebe.org/) - regional language
-- [Kashubian Dictionary](https://sloworz.org/) - language resource
-- [Kashubian-Polish Dictionary](https://literat.ug.edu.pl/remus/0100.htm) - bilingual resource
-- [Silesian Dictionary](https://www.slownikslaski.pl/polskoslaski.html) - regional language
-
-### Slang
-- [Urban Dictionary Polish](https://www.miejski.pl/) - slang database
-- [Polish Slang Categories](https://pl.wiktionary.org/wiki/Kategoria:Polski_(slangi)) - slang classification
-- [Slang Dictionary](https://www.slangu.pl/) - informal language
-- [Regional Dialect Dictionary](http://ciecina.eu/gwara/slownik) - local speech
+- [Trax Elektronik](https://www.traxelektronik.pl/pogoda/kamery/) — Road conditions and weather cameras.
+- [Rzeszów](https://kamery-rzeszow.pl/)
+- [Szczecin](https://lantech.com.pl/liveszczecin/)
 
 ## Transport
 
-### Air Transport
-- [Flight Radar](https://www.esky.pl/radar) - live flight tracking
-- [Civil Aviation Office](https://ulc.gov.pl/publikacje/publikacje) - aviation authority
-- [Aviation Accident Investigation Commission](https://pkbwl.gov.pl/raporty/) - safety reports
-- [Airfields in Poland](https://lotniska.dlapilota.pl/) - aviation facilities
-- [Aircraft Photo Database](https://skrzydla.org/) - aircraft gallery
-- [Aviation Portal](https://lotnictwo.net.pl/gallery-home/) - aviation forum
+### Roads and public transport
 
-### Vehicle Transport
-- [Insurance Verification](https://www.ufg.pl/infoportal/faces/pages_home-page) - vehicle insurance check
-- [Vehicle History](https://moj.gov.pl/nforms/engine/ng/index?xFormsAppName=HistoriaPojazdu#/search) - official vehicle records
-- [VIN Decoder](https://pl.vindecoder.pl/en) - vehicle identification
-- [Autobaza Vehicle Check](https://www.autobaza.pl/) - vehicle history
-- [Registration Date](https://datarejestracji.senda.pl/) - vehicle registration info
-- [License Plate Search](https://rejestracje.website.media.pl/) - registration lookup
-- [Leasing Assignments](https://cesjeleasingu.pl) - vehicle leasing
-- [Stolen Vehicles](https://skradzione-samochody.pl/) - theft database
-- [Real-time Public Transport](https://jedzie.pl/) - live transit
-- [Route Planner](https://jakdojade.pl/onboarding) - public transport
-- [Warsaw Transit](https://czynaczas.pl/warsaw) - city transport
-- [License Plates Photos](http://tablicerejestracyjne.pl/) - plate imagery
-- [Truck Spotters](https://www.truck-spotters.eu/) - trucking community
+- [GDDKiA](https://drogi.gddkia.gov.pl/mapy/mapa-informacji-drogowej) — National road conditions and disruptions.
+- [Border Guard](https://strazgraniczna.pl/pl/mapa-przejsc-i-obiektow/1,dok.html) — Official border crossings.
+- [Jedzie.pl](https://jedzie.pl/) — Real-time public transport.
+- [Jakdojade](https://jakdojade.pl/onboarding) — Journey planner.
+- [CzyNaCzas](https://czynaczas.pl/warsaw) — Warsaw public transport.
 
-### Rail Transport
-- [Railway Stations Map](https://bezpieczenstwo.maps.arcgis.com/apps/webappviewer/index.html?id=5c5e66342b7d4aa99519fce06868eecc) - station locations
-- [Passenger Portal](https://portalpasazera.pl/Plakaty) - train schedules
-- [Railway Atlas](https://www.atlaskolejowy.net/) - rail network
+### Vehicle records
 
-### Maritime Transport
-- [Maritime Economy](https://www.gov.pl/web/infrastruktura/gospodarka-morskaf) - maritime sector
-- [Maritime Transport Data](https://data.europa.eu/data/datasets/8daeeyeymle8bws3qascq?locale=pl&) - shipping statistics
-- [Ships and Vessels Archive](https://hela.com.pl/galerie/archiwum/statki.htm) - maritime photos
-- [Maritime Portal](https://www.portalmorski.pl/) - shipping news
+- [Historia Pojazdu](https://www.gov.pl/web/gov/sprawdz-historie-pojazdu) — Government vehicle history service. Check the page for the identifiers required.
+- [UFG](https://www.ufg.pl/infoportal/faces/pages_home-page) — Check motor liability insurance for a given date.
+- [Autobaza](https://www.autobaza.pl/) — Commercial vehicle history reports.
+- [DataRejestracji](https://datarejestracji.senda.pl/) — Vehicle registration date lookup.
+- [Registration plates](https://rejestracje.website.media.pl/) — Reference information about registration marks.
+- [Cesje Leasingu](https://cesjeleasingu.pl) — Vehicle lease transfers.
+- [Skradzione Samochody](https://skradzione-samochody.pl/) — Community reports of stolen vehicles.
+- [Truck Spotters](https://www.truck-spotters.eu/) — Truck photography and discussion.
 
-## Information Sources
+### Rail
 
-- [Counterintelligence](https://counterintelligence.pl/) - OSINT/NETSEC/NATSEC
-- [Sekurak OSINT](https://sekurak.pl/tag/osint/) - cybersecurity blog
-- [Information Market](https://rynekinformacji.pl/) - intelligence news
-- [Internet Time to Act](https://www.internet-czas-dzialac.pl/) - digital rights
-- [Dark Side](https://www.ciemnastrona.com.pl/) - cybersecurity
-- [Open Sources](https://otwartezrodla.pl/) - OSINT resources
-- [Intelligence Publications](https://www.abw.gov.pl/wyd/) - official intelligence
-- [Payload](https://payload.pl/) - cybersecurity blog
-- [Safe Darkweb Sites](https://pl.wizcase.com/blog/bezpiecznie-znajdz-najlepsze-ciemne-strony-internetowe/) - darkweb guide
-- [Active Tor Sites](https://itcontent.eu/aktywne-strony-tor/) - darkweb directory
-- [OSINT Workshop](https://osintownia.pl/blog/) - OSINT training
-- [Open Security](https://opensecurity.pl/) - security portal
-- [PSE CERT Blog](https://cert.pse-online.pl/blog/) - cybersecurity
-- [CERT Polska Facebook](https://www.facebook.com/CERT.Polska) - security updates
-- [CERT OUCH Publications](https://cert.pl/ouch/) - security awareness
-- [EmailLabs Blog](https://emaillabs.io/blog/) - email security
-- [Fintek Cybersecurity](https://fintek.pl/aktualnosci/cyberbezpieczenstwo/) - financial security
+- [Portal Pasażera](https://portalpasazera.pl/Plakaty) — Station timetable posters from PKP PLK.
+- [Atlas Kolejowy](https://www.atlaskolejowy.net/) — Railway lines, stations and infrastructure.
+- [Railway station map](https://bezpieczenstwo.maps.arcgis.com/apps/webappviewer/index.html?id=5c5e66342b7d4aa99519fce06868eecc) — ArcGIS viewer.
+
+### Aviation
+
+- [Civil Aviation Authority (ULC)](https://ulc.gov.pl/publikacje/publikacje) — Publications.
+- [Civil airports and landing sites](https://ulc.gov.pl/lotniska/rejestr-lotnisk-i-ewidencja-ladowisk) — Official registers from ULC.
+- [ULC laser restrictions](https://caa-pl.maps.arcgis.com/apps/webappviewer/index.html?id=d1bf774f23b74986ade794cc9ad13819) — Aviation safety map.
+- [PKBWL](https://pkbwl.gov.pl/raporty/) — Civil aviation incident and accident reports.
+- [dlapilota.pl](https://lotniska.dlapilota.pl/) — Airfield directory.
+- [eSky](https://www.esky.pl/radar) — Flight tracking.
+- [Skrzydla.org](https://skrzydla.org/) — Aircraft photographs.
+- [Lotnictwo.net.pl](https://lotnictwo.net.pl/gallery-home/) — Aviation gallery.
+
+### Maritime
+
+- [Ministry of Infrastructure](https://www.gov.pl/web/infrastruktura/gospodarka-morskaf) — Maritime economy.
+- [Statistics Poland](https://stat.gov.pl/obszary-tematyczne/transport-i-lacznosc/transport/gospodarka-morska-w-polsce-w-2025-r-%2C7%2C23.html) — Maritime trade and port statistics for 2025.
+- [Maritime charts](https://bhmw.gov.pl/pl/pages/morskie-mapy-nawigacyjne-2018-09-20-v/) — Hydrographic Office chart information.
+- [Helska Galeria](https://hela.com.pl/galerie/archiwum/statki.htm) — Historical ship photographs.
+- [Portal Morski](https://www.portalmorski.pl/) — Shipping news.
+
+## Phone numbers
+
+### Regulators and operator directories
+
+- [UKE](https://bip.uke.gov.pl/numeracja/dostawca-uslug/) — Check the provider serving a telephone number.
+- [UKE](https://bip.uke.gov.pl/wyszukiwarka-rejestr-premium) — Premium-rate service register.
+- [Plus](https://www.plus.pl/ksiazka-tel-abonentow) — Subscriber directory.
+- [Vectra](https://www.vectra.pl/ksiazka-telefoniczna/) — Telephone directory.
+- [Play](https://www.play.pl/biuronumerow) — Directory enquiries.
+- [T-Mobile](https://www.t-mobile.pl/c/biuro-numerow) — Directory enquiries.
+
+### Community reports
+
+User reports can flag unwanted calls. They cannot establish who called, since caller ID can be spoofed.
+
+- [KtoTo.info](https://www.ktoto.info/)
+- [NieznanyNumer.pl](https://www.nieznanynumer.pl/)
+- [Nieznany-Numer.pl](https://www.nieznany-numer.pl/)
+- [InfoNumer.pl](https://infonumer.pl/)
+
+## Domains
+
+### Registration records
+
+- [NASK](https://www.dns.pl/whois) — Official WHOIS service for .pl domains.
+- [NASK deletion list](https://www.dns.pl/deleted_domains.txt) — Recently deleted .pl domains.
+- [Intensys](https://whois.intensys.pl/) — WHOIS lookup.
+- [cyber_Folks](https://cyberfolks.pl/domeny/whois/) — WHOIS lookup.
+
+### Domain restrictions
+
+- [Ministry of Finance](https://hazard.mf.gov.pl/) — Official register of domains offering unauthorised gambling.
+- [Rejestr Domen Zakazanych](https://www.rejestrdomenzakazanych.pl/) — Independent directory of restricted domains.
+
+### Registrars and providers
+
+- [home.pl](https://home.pl/)
+- [Domenomania](https://domenomania.pl/)
+- [Netstrefa](https://www.netstrefa.pl/)
+- [Cyfronet AGH](https://www.cyfronet.pl/pl) — Academic computing centre.
+
+## Radio and telecommunications
+
+- [UKE](https://bip.uke.gov.pl/pozwolenia-radiowe/wykaz-pozwolen-radiowych/) — Published radio permits.
+- [FM Poland](https://fm-poland.pl/mapa/) — Amateur radio network map.
+- [Radiosondy.info](https://radiosondy.info/) — Weather balloon tracking.
+- [Przemienniki.net](https://przemienniki.net/) — Amateur radio repeater directory and map.
+- [Częstotliwości](https://czestotliwosci.pl.tl/) — Community frequency reference.
+- [BTSearch](https://btsearch.pl/) — Mobile network coverage and station map.
+- [BTS](https://bts.socware.pl/) — Map of mobile network stations.
+
+## Discussion forums
+
+### General and local discussion
+
+- [Forum Gazeta.pl](https://forum.gazeta.pl/forum/0,0.html#s=NavIco)
+- [Racjonalista](https://www.racjonalista.pl/index.php/s,33) — Discussion rules and community.
+- [Joe Monster](https://joemonster.org/forum/) — Entertainment.
+- [Bytomski](https://www.bytomski.pl/forum) — Bytom.
+- [M-forum](https://m-forum.pl/) — Youth discussions.
+- [Ostrowiec Świętokrzyski](https://www.ostrowiecnr1.pl/forum/)
+- [Ateista.pl](https://ateista.pl/) — Atheism and religion.
+- [MyPolacy](https://www.mypolacy.de/forum-dla-polakow-w-niemczech/) — Polish community in Germany.
+- [Paranormalium](https://forum.paranormalium.pl/)
+- [Forum Libertarian](https://libertarianizm.net/)
+
+### Hobbies and technology
+
+- [Alfaholicy](https://forum.alfaholicy.org/) — Alfa Romeo owners.
+- [Nissan Klub Polska](https://forum.nissanklub.pl/)
+- [SAT Kurier](https://forum.satkurier.pl/forum/23-hyde-park/) — Satellite television community.
+- [Dragon Ball Nao](https://dbnao.net/forum/viewforum.php?f=17) — Off-topic section of a Dragon Ball fan forum.
+- [Łowcy Gier](https://lowcygier.pl/forum/) — Gaming deals.
+- [Elektroda](https://www.elektroda.pl/rtvforum/forums.html) — Electronics and repairs.
+- [Poltergeist](https://forum.polter.pl/index.php) — Fantasy, science fiction and games.
+
+## Media and commentary
+
+- [LookCam](https://lookcam.com/) — Creator livestreams.
+- [BanBye](https://banbye.com/) — Video platform, sign-in may be required.
+- [PCh24TV](https://pch24.pl/pch24tv/) — Video and commentary.
+- [JBZD](https://jbzd.com.pl/) — Memes.
+- [Wiocha.pl](https://wiocha.pl/) — Memes and viral posts.
+- [GlamRap](https://glamrap.pl/) — Hip-hop news.
+- [Pudelek](https://www.pudelek.pl/) — Entertainment and celebrity coverage.
+- [Nacjonalista.pl](https://www.nacjonalista.pl/) — Nationalist commentary.
+- [Dziennik gajowego Maruchy](https://marucha.wordpress.com/) — Personal blog.
+- [Niepoprawni.pl](https://niepoprawni.pl/) — Political commentary.
+- [Polskie Niezależne Media](http://zaprasza.net/) — Media and commentary.
+- [Wysokie Obcasy](https://www.wysokieobcasy.pl/wysokie-obcasy/0,0.html) — Magazine.
+
+## Social media
+
+- [Albicla](https://albicla.com/witamy)
+- [Fotka](https://fotka.com/)
+- [GG](https://www.gg.pl/gg/pl/search) — Instant messaging.
+- [Hejto](https://www.hejto.pl/) — Discussion platform.
+- [Lurker](https://lurker.land/)
+- [Mastodon](https://mastodon.online/search) — Search on the mastodon.online instance.
+- [Moblo](http://moblo.pl/)
+- [Osobie.pl](http://osobie.pl/)
+- [Szmer](https://szmer.info/) — Federated discussion platform.
+- [Queer.pl](https://queer.pl/users) — Community profiles.
+- [Wykop](https://wykop.pl/) — News and discussions.
+
+## Football supporters
+
+### General discussion
+
+- [Kibice.net](https://www.kibice.net/forum/)
+- [Styl Kibica](https://www.stylkibica.net/grill/)
+- [Stadionowi Oprawcy](https://stadionowioprawcy.net/kategoria/pozaboiskowe-spotkania/) — Supporter news.
+- [Stadionowi Oprawcy](https://stadionowioprawcy.net/wybierz-ekipe/) — Club profiles.
+
+### Club forums and fan sites
+
+- [Arka Gdynia](https://forum.arkowcy.pl/)
+- [Cracovia](https://cracovia.krakow.pl/?sort=latest)
+- [Elana Toruń](http://www.elanowcy.pl/)
+- [GKS Katowice](https://forumgieksy.pl/)
+- [Górnik Zabrze](https://forum.sociosgornik.org/)
+- [Hutnik Kraków](https://forum.hutnik.krakow.pl/)
+- [Jagiellonia Białystok](https://www.forum-jagiellonii.pl/)
+- [Lechia Gdańsk](http://lechia.gda.pl/forum/)
+- [Legia Warszawa](https://forum.legionisci.com/) — Forum.
+- [Legia Warszawa](http://zyleta.info/) — Żyleta.
+- [Resovia Rzeszów](https://forum.resovia.rzeszow.pl/)
+- [Ruch Chorzów](https://forumniebiescy.pl/)
+- [Sandecja Nowy Sącz](http://www.sandecja.org/forum/viewforum.php?f=17)
+- [Śląsk Wrocław](https://forumwks.pl/)
+- [Unia Tarnów](https://forum.uniatarnow.net/)
+- [Wisłoka Dębica](https://www.wislokadebica.pl/forum/)
+- [Zagłębie Sosnowiec](https://zaglebie.sosnowiec.pl/forum/)
+
+## Dating services
+
+- [IPON](https://ipon.org.pl/)
+- [Zapisani Sobie](https://zapisanisobie.pl/)
+- [Przeznaczeni](https://www.przeznaczeni.pl/)
+- [Sympatia](https://sympatia.onet.pl/)
+- [eDarling](https://www.edarling.pl/)
+- [MyDwoje](https://www.mydwoje.pl/)
+- [Buziak](https://buziak.pl/)
+
+### Adult services and classifieds (18+)
+
+- [Escort Club](https://pl.escort.club/)
+- [Kramik](https://kramik.pl/oferty/towarzyskie)
+- [LM.pl](https://www.lm.pl/ogloszenia/lista/ero)
+- [Zbiornik](https://zbiornik.com/)
+- [Erodate](https://www.erodate.pl/)
+- [Datezone](https://pl.datezone.com/)
+
+## Language and slang
+
+### Dictionaries and symbols
+
+- [Słownik języka polskiego PWN](https://sjp.pwn.pl/) — Contemporary Polish.
+- [Electronic dictionary of 17th and 18th century Polish](https://sxvii.pl/#)
+- [Ling.pl](https://ling.pl/) — Multilingual dictionary.
+- [Grażdanka](https://grazdanka.tomaszdunia.pl/) — Cyrillic alphabets.
+- [Wszystkie Symbole](https://wszystkiesymbole.pl/) — Symbols and their meanings.
+
+### Regional languages and dialects
+
+- [University of Warsaw](http://www.dialektologia.uw.edu.pl/) — Polish dialects.
+- [Kaszëbë](https://kaszebe.org/) — Polish–Kashubian translation.
+- [Słowôrz](https://sloworz.org/) — Kashubian dictionary.
+- [University of Gdańsk](https://literat.ug.edu.pl/remus/0100.htm) — Kashubian–Polish glossary.
+- [Słownik Śląski](https://www.slownikslaski.pl/polskoslaski.html) — Polish–Silesian dictionary.
+- [Cięcina](http://ciecina.eu/gwara/slownik) — Local dialect glossary.
+
+### Slang
+
+- [Miejski.pl](https://www.miejski.pl/) — Community slang dictionary.
+- [Wiktionary](https://pl.wiktionary.org/wiki/Kategoria:Polski_%28slangi%29) — Polish slang categories.
+- [Slangu.pl](https://www.slangu.pl/) — Informal expressions.
+
+## URL shorteners
+
+- [Cutt.ly](https://cutt.ly/pl)
+- [Short-link.me](https://short-link.me/pl/)
+- [Skroc.pl](https://skroc.pl/)
+- [Tiny.pl](https://tiny.pl/)
+- [Utn.pl](https://utn.pl/)
+
+## Test data
+
+Use synthetic examples when testing forms. Do not submit generated identifiers as genuine records.
+
+- [Niepodam.pl](https://niepodam.pl/) — Disposable email.
+- [Generatory IT](http://generatory.it/) — Sample Polish identifiers.
+- [Testerzy.pl](https://testerzy.pl/baza-wiedzy/narzedzia-online/generator/zestaw-danych) — Sample datasets for software testing.
+- [DaneTestowe.pl](https://danetestowe.pl/generator) — Test data generator.
+- [Generator Liczb](https://generatorliczb.pl/generator-nip) — Sample NIP values.
+- [CStudios](https://pesel.cstudios.pl/o-generatorze/generator-on-line) — Sample PESEL values.
+
+## Tor resources
+
+- [PAYLOAD](https://payload.pl/zelazne-zasady-dla-uzytkownikow-sieci-tor/) — Polish-language guide to Tor.
+- [IT Content](https://itcontent.eu/aktywne-strony-tor/) — Third-party directory of onion services.
+- [Cebulka](http://cebulka7uxchnbpvmqapg5pfos4ngaxglsktzvha7a5rigndghvadeyd.onion/index.php) — Tor-only forum. Availability has not been verified.
+
+## Research resources
+
+### Open source research and privacy
+
+- [Counterintelligence.pl](https://counterintelligence.pl/) — Open source research and security analysis.
+- [Sekurak](https://sekurak.pl/tag/osint/) — Articles tagged OSINT.
+- [Rynek Informacji](https://rynekinformacji.pl/) — Information research and verification.
+- [Internet. Czas działać!](https://www.internet-czas-dzialac.pl/) — Digital rights and privacy.
+- [Ciemna Strona](https://www.ciemnastrona.com.pl/) — Online privacy and scams.
+- [Otwarte Źródła](https://otwartezrodla.pl/)
+- [ABW](https://www.abw.gov.pl/wyd/) — Agency publications.
+- [PAYLOAD](https://payload.pl/)
+- [OSINTownia](https://www.osintownia.pl/blog/) — Research blog.
+- [OpenSecurity.pl](https://opensecurity.pl/)
+
+### Security publications
+
+- [CERT Polska](https://cert.pl/) — Incident reports and advisories.
+- [OUCH!](https://cert.pl/ouch/) — Security awareness newsletter in Polish.
+- [CERT Polska on Facebook](https://www.facebook.com/CERT.Polska)
+- [CERT PSE](https://cert.pse-online.pl/blog/) — Blog.
+- [EmailLabs](https://emaillabs.io/blog/) — Email delivery and security.
+- [Fintek](https://fintek.pl/aktualnosci/cyberbezpieczenstwo/) — Financial cybersecurity news.
 
 ---
 
-*This resource list is maintained for educational and research purposes. Users should comply with applicable laws and terms of service when accessing these resources.*
+[Back to contents](#contents)
+
+Use these resources for lawful research. Respect privacy, access restrictions and each service’s terms. Check the original source before publishing a claim about a person.
