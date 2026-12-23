@@ -36,6 +36,7 @@ Use a company’s KRS number to match its register entry to its financial statem
 ### Directories and employer reviews
 
 - [Rejestr.io](https://rejestr.io/) — Explore KRS entries, company filings and links between organisations.
+- [Compabase](https://compabase.com/) — Company profiles in English, Polish and German: register data, financial statements, ownership links, tenders and insolvency notices.
 - [IMSiG](https://www.imsig.pl/szukaj) — Search company register entries and court announcements.
 - [ALEO](https://aleo.com/pl/) — Company profiles and business listings.
 - [Panorama Firm](https://panoramafirm.pl/) — Business directory by location and industry.
